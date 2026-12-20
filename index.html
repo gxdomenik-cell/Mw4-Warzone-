@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MW4 Warzone · Waffen-Konfigurator</title>
+  <meta name="description" content="3D-Waffen-Konfigurator für MW4 Warzone: Waffen, Aufsätze, Meta-Builds, Freischaltungen und Tarnungen.">
+  <link rel="stylesheet" href="app/styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/build/three.module.js",
+        "three/addons/": "./vendor/three/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="app/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <h1>MW4 Warzone <span class="brand-sub">Waffen-Konfigurator</span></h1>
+        <p id="catalogInfo" class="brand-info">Lade Daten …</p>
+      </div>
+    </div>
+    <nav class="top-actions">
+      <button id="galleryBtn" class="btn ghost" type="button">Übersichten</button>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="Waffen">
+      <div class="search">
+        <input id="search" type="search" placeholder="Waffe suchen …" aria-label="Waffe suchen" autocomplete="off">
+      </div>
+      <div id="classFilter" class="chips" role="group" aria-label="Kategorie filtern"></div>
+      <div id="weaponList" class="weapon-list"></div>
+    </aside>
+
+    <section class="stage" aria-label="3D-Ansicht">
+      <div class="stage-head">
+        <div class="stage-title">
+          <div id="wClass" class="eyebrow"></div>
+          <h2 id="wName">&nbsp;</h2>
+          <div id="wMeta" class="meta-line"></div>
+        </div>
+        <div class="stage-tools">
+          <button id="rotateBtn" class="icon-btn" type="button" title="Automatisch drehen" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4.5h-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button id="resetViewBtn" class="icon-btn" type="button" title="Ansicht zurücksetzen">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <button id="shareBtn" class="btn ghost small" type="button" title="Link zu diesem Build kopieren">Link kopieren</button>
+          <button id="clearBtn" class="btn ghost small" type="button">Alle entfernen</button>
+        </div>
+      </div>
+      <div id="viewport" class="viewport">
+        <div id="loading" class="loading" role="status">Lade Modell …</div>
+        <div id="buildCode" class="build-code" hidden></div>
+        <div id="ammoChip" class="ammo-chip" hidden></div>
+        <p class="viewport-hint">Ziehen zum Drehen · Scrollen zum Zoomen · Rechtsklick zum Verschieben</p>
+      </div>
+      <div id="equippedBar" class="equipped-bar" aria-label="Ausgewählte Aufsätze"></div>
+    </section>
+
+    <aside class="panel" aria-label="Details">
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" type="button" role="tab" data-tab="attachments" aria-selected="true">Aufsätze</button>
+        <button class="tab" type="button" role="tab" data-tab="builds" aria-selected="false">Builds</button>
+        <button class="tab" type="button" role="tab" data-tab="camos" aria-selected="false">Tarnungen</button>
+        <button class="tab" type="button" role="tab" data-tab="info" aria-selected="false">Daten</button>
+      </div>
+      <div class="tab-bodies">
+        <div id="tab-attachments" class="tab-body" role="tabpanel"></div>
+        <div id="tab-builds" class="tab-body" role="tabpanel" hidden></div>
+        <div id="tab-camos" class="tab-body" role="tabpanel" hidden></div>
+        <div id="tab-info" class="tab-body" role="tabpanel" hidden></div>
+      </div>
+    </aside>
+  </main>
+
+  <dialog id="gallery" class="gallery">
+    <div class="gallery-head">
+      <h2>Übersichten</h2>
+      <button class="icon-btn" type="button" data-close title="Schließen" aria-label="Schließen">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div id="galleryGrid" class="gallery-grid"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

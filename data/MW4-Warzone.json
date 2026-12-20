@@ -1,0 +1,3555 @@
+{
+  "version": 1,
+  "game": "MW4 Warzone",
+  "season": "1 Reloaded",
+  "collected": "2026-12-20",
+  "sources": {
+    "d7": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+    "d0": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-mw4-warzone-season-1-patch-notes",
+    "d1": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+    "d4": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+    "d6": "https://www.callofduty.com/blog/2026/11/call-of-duty-modern-warfare-4-warzone-season-1",
+    "level0": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-warzone-season-1-announcement",
+    "t1": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+    "t0": "https://wzstats.gg/",
+    "d3": "https://codmunity.gg/warzone",
+    "up": "https://upblazed.com/tools/mw4-camo-tracker/warzone",
+    "d8": "https://livecamotracker.com/mw4/camos/warzone",
+    "c0": "https://dotesports.com/call-of-duty/guides/jak-12-camo-challenges-mw4-warzone",
+    "t2": "https://dotesports.com/call-of-duty/guides/zlr-talonhawk-camo-challenges-mw4-warzone"
+  },
+  "meta": {
+    "date": "2026-12-19",
+    "source": "t0",
+    "mode": "Warzone",
+    "ranges": {
+      "LongRange": [
+        "mw4-axion",
+        "mw4-han-86",
+        "mw4-cronen-osprey",
+        "mw4-kastov-762",
+        "mw4-m4",
+        "mw4-patriot-xmr",
+        "mw4-hyeon-burst",
+        "mw4-cronen-squall"
+      ],
+      "CloseRange": [
+        "mw4-csg-35",
+        "mw4-ppsh-41",
+        "mw4-wz55-striga",
+        "mw4-iso-nightshade",
+        "mw4-jak-12",
+        "mw4-vel-46",
+        "mw4-x-58-nyx"
+      ],
+      "Sniper": [
+        "mw4-mosin-nagant",
+        "mw4-kg-7-vulcan",
+        "mw4-astaroth-57",
+        "mw4-signal-50"
+      ],
+      "SniperSupport": [
+        "mw4-axion"
+      ]
+    }
+  },
+  "loadout": {
+    "perkSlots": [
+      [
+        "Incognito",
+        "Stocked",
+        "Field Medic",
+        "Hunter",
+        "Surveyor"
+      ],
+      [
+        "Deft Hands",
+        "Mountaineer",
+        "Adaptive",
+        "Drill Instructor",
+        "Scavenger"
+      ],
+      [
+        "Wingman",
+        "Berserker",
+        "Survivor",
+        "Quick Fix",
+        "Tempered"
+      ]
+    ],
+    "elite": [
+      "Athleticism",
+      "Fieldcraft",
+      "Phantom"
+    ],
+    "lethal": [
+      "Tripwire Mine",
+      "Claymore",
+      "Drill Charge",
+      "Frag Grenade",
+      "Molotov",
+      "Proximity Mine",
+      "Semtex",
+      "Thermite",
+      "Throwing Knife",
+      "C4"
+    ],
+    "tactical": [
+      "Screamer Mine",
+      "Concussion Grenade",
+      "Flash Grenade",
+      "Heartbeat Sensor",
+      "Shock Charge",
+      "Smoke Grenade",
+      "Snapshot Grenade",
+      "Stim"
+    ],
+    "augments": [
+      "Breacher",
+      "Sharpshooter",
+      "Gunslinger"
+    ]
+  },
+  "completion": {
+    "gold": "8 Spieler-Kills in einem Match",
+    "classRules": {
+      "AR": [
+        8,
+        "25 Kopftreffer",
+        "15×2 in 10 s"
+      ],
+      "SMG": [
+        5,
+        "15 von hinten",
+        "25 Hüftfeuer"
+      ],
+      "SG": [
+        2,
+        "25 Hüftfeuer",
+        "15×2 ohne Nachladen"
+      ],
+      "LMG": [
+        3,
+        "10×3 ohne Tod",
+        "15×2 ohne Loslassen des Abzugs"
+      ],
+      "DMR": [
+        3,
+        "35 liegend",
+        "45 ohne Schaden vom Ziel"
+      ],
+      "SR": [
+        3,
+        "35 liegend",
+        "35 One-Shots"
+      ],
+      "HG": [
+        4,
+        "10 von hinten",
+        "20 Hüftfeuer"
+      ],
+      "RL": [
+        4,
+        "8×2 ohne Schaden zu nehmen",
+        "5×10 in einem Match"
+      ],
+      "ME": [
+        1,
+        "10×3 ohne Tod",
+        "15 von hinten"
+      ]
+    },
+    "mastery": [
+      [
+        "Parallax",
+        300,
+        "Matches mit mindestens 5 Kills"
+      ],
+      [
+        "Damascus Reforged",
+        200,
+        "Serien mit 2 Kills ohne Platten einzusetzen"
+      ],
+      [
+        "Empyros",
+        75,
+        "Top-5-Platzierungen mit mindestens 6 Kills"
+      ]
+    ]
+  },
+  "patch": {
+    "source": "d4",
+    "date": "2026-12-02",
+    "damageRanges": {
+      "Axion": [
+        40,
+        38,
+        34,
+        59.99,
+        32
+      ],
+      "Cronen Osprey": [
+        30,
+        34.9,
+        26,
+        52.02,
+        24
+      ],
+      "ISO Nightshade": [
+        32,
+        12.52,
+        29,
+        21.01,
+        23
+      ],
+      "WZ.55 Striga": [
+        44,
+        12.6,
+        39,
+        21.51,
+        32
+      ],
+      "PPSh-41": [
+        28,
+        11,
+        25,
+        20.98,
+        19
+      ],
+      "CSG-35": [
+        27,
+        11.48,
+        24,
+        20.02,
+        19
+      ]
+    },
+    "adsMs": {
+      "ISO Nightshade": 185,
+      "PPSh-41": 200,
+      "Astaroth .57": 658,
+      "KG-7 Vulcan": 590
+    },
+    "velocityMs": {
+      "Axion": 900,
+      "Cronen Osprey": 870
+    }
+  },
+  "weapons": [
+    {
+      "id": "mw4-han-86",
+      "name": "Han 86",
+      "cl": "AR",
+      "unlock": "sofort (WZ)",
+      "max": 72,
+      "mag": 30,
+      "rpm": 740,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Han X20 Skybreaker",
+      "blocks": [
+        "Optic",
+        "Stock",
+        "Barrel"
+      ],
+      "military": [
+        10,
+        18,
+        25,
+        34,
+        42,
+        50,
+        57,
+        65
+      ],
+      "special": [
+        [
+          "Smoke",
+          "10 aufgestützt"
+        ],
+        [
+          "Stormwave",
+          "25 Schalldämpfer"
+        ],
+        [
+          "Red",
+          "8×3 ohne Tod"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/han-86/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "Han 86 Long Range",
+          "code": "A03-3KB4J-BPH2Q-FL11",
+          "parts": [
+            [
+              "Optic",
+              "Cronen R808",
+              19
+            ],
+            [
+              "Muzzle",
+              "FSS IS300",
+              6
+            ],
+            [
+              "Barrel",
+              "Hanbit Lightning-7 465mm",
+              18
+            ],
+            [
+              "Magazine",
+              "45 Round Mag",
+              51
+            ],
+            [
+              "Ammunition",
+              "5.56 NATO High Velocity",
+              70
+            ]
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "role": "Han 86 Sniper Support",
+          "code": "A03-AUXZ7-Y56N1-1",
+          "parts": [
+            [
+              "Optic",
+              "ZLR Type C",
+              27
+            ],
+            [
+              "Muzzle",
+              "XRK Mil-Tac Suppressor",
+              44
+            ],
+            [
+              "Barrel",
+              "SA K556 16\"",
+              21
+            ],
+            [
+              "Magazine",
+              "45 Round Mag",
+              51
+            ],
+            [
+              "Stock",
+              "Meiko L9P-Fold",
+              45
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/han-86"
+    },
+    {
+      "id": "mw4-m4",
+      "name": "M4",
+      "cl": "AR",
+      "unlock": 14,
+      "max": 72,
+      "mag": 30,
+      "rpm": 810,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "M4 Hurricane",
+      "blocks": [
+        "Barrel",
+        "Magazine"
+      ],
+      "military": [
+        9,
+        17,
+        25,
+        34,
+        43,
+        50,
+        58,
+        63
+      ],
+      "special": [
+        [
+          "Myriad",
+          "10 aus nächster Nähe"
+        ],
+        [
+          "Night Ops",
+          "10 aufgestützt"
+        ],
+        [
+          "Green",
+          "15 von hinten"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/m4/camos",
+      "builds": [
+        {
+          "date": "2026-11-13",
+          "role": "M4 Sniper Support",
+          "code": "A05-B1GMX-4IEU1-1",
+          "parts": [
+            [
+              "Optic",
+              "ZLR Type C",
+              52
+            ],
+            [
+              "Muzzle",
+              "XRK Mil-Tac Suppressor",
+              65
+            ],
+            [
+              "Underbarrel",
+              "Hurricane Grip",
+              72
+            ],
+            [
+              "Stock",
+              "Hurricane Stock",
+              72
+            ],
+            [
+              "Laser",
+              "SA Laz-500",
+              24
+            ],
+            [
+              "Apex",
+              "M4 Hurricane",
+              72
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/m4",
+      "militaryUp": [
+        10,
+        18,
+        26,
+        35,
+        39,
+        44,
+        51,
+        59
+      ]
+    },
+    {
+      "id": "mw4-hyeon-burst",
+      "name": "Hyeon Burst",
+      "cl": "AR",
+      "unlock": 21,
+      "max": 68,
+      "mag": 30,
+      "rpm": 375,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Hyeon Hyperburst",
+      "blocks": null,
+      "military": [
+        9,
+        16,
+        25,
+        31,
+        39,
+        48,
+        54,
+        61
+      ],
+      "special": [
+        [
+          "Ponderosa",
+          "5×2 ohne Nachladen"
+        ],
+        [
+          "Red Rain",
+          "10 auf Distanz"
+        ],
+        [
+          "Kitty Kaos",
+          "45 Schalldämpfer"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/hyeon-burst/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "Hyeon Burst Long Range",
+          "code": "A09-3KBRP-XM6IH-6911",
+          "parts": [
+            [
+              "Optic",
+              "Locus PX3 Canted",
+              11
+            ],
+            [
+              "Muzzle",
+              "FSS IS300",
+              67
+            ],
+            [
+              "Barrel",
+              "Mugi Seungri-0P 609mm",
+              36
+            ],
+            [
+              "Magazine",
+              "40 Round Mag",
+              10
+            ],
+            [
+              "Ammunition",
+              "6.8x43mm High Velocity",
+              52
+            ]
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "role": "Hyeon Burst Long Range",
+          "code": "A09-3KB4J-C2AT3-3P11",
+          "parts": [
+            [
+              "Optic",
+              "Cronen R808",
+              12
+            ],
+            [
+              "Muzzle",
+              "FSS IS300",
+              67
+            ],
+            [
+              "Barrel",
+              "Mugi Seungri-0P 609mm",
+              36
+            ],
+            [
+              "Rear Grip",
+              "HYN-Meipeul",
+              8
+            ],
+            [
+              "Ammunition",
+              "6.8x43mm High Velocity",
+              52
+            ],
+            [
+              "Apex",
+              "Hyeon Hyperburst",
+              68
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/hyeon-burst",
+      "militaryUp": [
+        10,
+        17,
+        26,
+        32,
+        40,
+        49,
+        55,
+        62
+      ]
+    },
+    {
+      "id": "mw4-patriot-xmr",
+      "name": "Patriot XMR",
+      "cl": "AR",
+      "unlock": 27,
+      "max": 72,
+      "mag": 25,
+      "rpm": 645,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Patriot XMR Volt",
+      "blocks": [
+        "Barrel"
+      ],
+      "military": [
+        11,
+        19,
+        27,
+        35,
+        42,
+        51,
+        58,
+        65
+      ],
+      "special": [
+        [
+          "Dune Sea",
+          "10 Hüftfeuer"
+        ],
+        [
+          "Scorch",
+          "25 Schalldämpfer"
+        ],
+        [
+          "Disperse",
+          "15 auf Distanz"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/patriot-xmr/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "Patriot XMR Long Range",
+          "code": "B04-26ERW-3NI1L-11",
+          "parts": [
+            [
+              "Optic",
+              "Cronen R808",
+              13
+            ],
+            [
+              "Muzzle",
+              "EXP Undertow Gen. 2",
+              25
+            ],
+            [
+              "Barrel",
+              "SO 898F 19\"",
+              60
+            ],
+            [
+              "Magazine",
+              "50 Round Drum Mag",
+              10
+            ],
+            [
+              "Stock",
+              "Hanbit B56T-L9",
+              22
+            ]
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "role": "Patriot XMR Sniper Support",
+          "code": "B04-AUY93-9Q6N1-1",
+          "parts": [
+            [
+              "Optic",
+              "ZLR Type C",
+              38
+            ],
+            [
+              "Muzzle",
+              "ZLR Cold Echo",
+              2
+            ],
+            [
+              "Magazine",
+              "35 Round Mag",
+              44
+            ],
+            [
+              "Rear Grip",
+              "Schlager Attack-7 Grip",
+              30
+            ],
+            [
+              "Stock",
+              "XRK Ranger D4",
+              47
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/patriot-xmr",
+      "militaryUp": [
+        11,
+        20,
+        28,
+        36,
+        43,
+        52,
+        59,
+        66
+      ]
+    },
+    {
+      "id": "mw4-kastov-762",
+      "name": "Kastov 762",
+      "cl": "AR",
+      "unlock": 34,
+      "max": 68,
+      "mag": 30,
+      "rpm": 600,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Kastov ARC",
+      "blocks": [
+        "Barrel"
+      ],
+      "military": [
+        9,
+        16,
+        25,
+        32,
+        39,
+        48,
+        56,
+        63
+      ],
+      "special": [
+        [
+          "Samnim",
+          "5×3 ohne Tod"
+        ],
+        [
+          "Raster Aux",
+          "10 auf Distanz"
+        ],
+        [
+          "Yellow",
+          "15 Hüftfeuer"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/kastov-762/camos",
+      "builds": [
+        {
+          "date": "2026-12-04",
+          "role": "Kastov 762 Long Range",
+          "code": "A01-23Y1W-CE5UH-11",
+          "parts": [
+            [
+              "Optic",
+              "Cronen R808",
+              26
+            ],
+            [
+              "Muzzle",
+              "Gauge-12 Mono",
+              34
+            ],
+            [
+              "Barrel",
+              "BCS-K 589mm Barrel",
+              24
+            ],
+            [
+              "Magazine",
+              "45 Round Mag 7.62",
+              10
+            ],
+            [
+              "Stock",
+              "Hanbit Blitz v.9",
+              67
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/kastov-762",
+      "militaryUp": [
+        10,
+        19,
+        27,
+        37,
+        45,
+        54,
+        61,
+        67
+      ]
+    },
+    {
+      "id": "mw4-oden",
+      "name": "Oden",
+      "cl": "AR",
+      "unlock": 39,
+      "max": 65,
+      "mag": 20,
+      "rpm": 413,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Comb",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Oden Sentinel",
+      "blocks": [
+        "Barrel",
+        "Muzzle"
+      ],
+      "military": [
+        11,
+        20,
+        24,
+        32,
+        38,
+        45,
+        52,
+        58
+      ],
+      "special": [
+        [
+          "Dark Moss",
+          "15 Miri 40mm"
+        ],
+        [
+          "Shale",
+          "5×2 ohne Nachladen"
+        ],
+        [
+          "Hot Rod",
+          "45 im Visier"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/oden/camos",
+      "builds": [
+        {
+          "date": "2026-11-06",
+          "role": "Oden Long Range",
+          "code": "B01-3KANR-WR1EX-PN11",
+          "parts": [
+            [
+              "Optic",
+              "SZ Lonewolf Holo",
+              15
+            ],
+            [
+              "Muzzle",
+              "TV Multical-77",
+              4
+            ],
+            [
+              "Barrel",
+              "Rockfall-900 Barrel",
+              5
+            ],
+            [
+              "Magazine",
+              "30 Round Mag",
+              10
+            ],
+            [
+              "Ammunition",
+              "12.7x55mm High Velocity",
+              61
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/oden",
+      "militaryUp": [
+        12,
+        21,
+        25,
+        33,
+        39,
+        46,
+        53,
+        59
+      ]
+    },
+    {
+      "id": "mw4-axion",
+      "name": "Axion",
+      "cl": "AR",
+      "unlock": 52,
+      "max": 69,
+      "mag": 30,
+      "rpm": 705,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Axion Clearcut",
+      "blocks": [
+        "Optic",
+        "Laser",
+        "Underbarrel",
+        "Stock",
+        "Rear Grip"
+      ],
+      "military": [
+        9,
+        18,
+        25,
+        33,
+        40,
+        47,
+        54,
+        61
+      ],
+      "special": [
+        [
+          "Splinter Rock",
+          "10 auf Distanz"
+        ],
+        [
+          "Sunset Tropic",
+          "10 Miri 40mm"
+        ],
+        [
+          "Cyan",
+          "15×2 ohne Nachladen"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/axion/camos",
+      "builds": [
+        {
+          "date": "2026-12-05",
+          "role": "Axion Long Range",
+          "code": "A04-2TKF8-253WD-11",
+          "parts": [
+            [
+              "Optic",
+              "Locus PX3 Canted",
+              21
+            ],
+            [
+              "Muzzle",
+              "FSS IS300",
+              28
+            ],
+            [
+              "Barrel",
+              "SA DMN-L 30\"",
+              6
+            ],
+            [
+              "Underbarrel",
+              "FSS Fireline Grip",
+              7
+            ],
+            [
+              "Magazine",
+              "100 Round Drum",
+              38
+            ]
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "role": "Axion Sniper Support",
+          "code": "A04-5FNB3-5Q11",
+          "parts": [
+            [
+              "Barrel",
+              "Matuzek S5-Brace",
+              29
+            ],
+            [
+              "Underbarrel",
+              "Mire-50 Tac Grip",
+              64
+            ],
+            [
+              "Magazine",
+              "40 Round Mag",
+              65
+            ],
+            [
+              "Rear Grip",
+              "C838 Grip",
+              4
+            ],
+            [
+              "Stock",
+              "XRK Relay 7",
+              59
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/axion",
+      "militaryUp": [
+        10,
+        19,
+        26,
+        34,
+        41,
+        48,
+        55,
+        62
+      ]
+    },
+    {
+      "id": "mw4-cronen-squall",
+      "name": "Cronen Squall",
+      "cl": "AR",
+      "unlock": 55,
+      "max": 67,
+      "mag": 20,
+      "rpm": 673,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Cronen Maelstrom",
+      "blocks": [
+        "Laser",
+        "Underbarrel"
+      ],
+      "military": [
+        9,
+        16,
+        23,
+        30,
+        38,
+        44,
+        53,
+        59
+      ],
+      "special": [
+        [
+          "Oni",
+          "10 aus nächster Nähe"
+        ],
+        [
+          "Urban Smoke",
+          "10 aufgestützt"
+        ],
+        [
+          "Optical Reverb",
+          "10×3 ohne Tod"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/cronen-squall/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "Cronen Squall Long Range",
+          "code": "B03-3KB4J-BPH2Q-EW11",
+          "parts": [
+            [
+              "Optic",
+              "Cronen R808",
+              15
+            ],
+            [
+              "Muzzle",
+              "EXP Undertow Gen. 2",
+              22
+            ],
+            [
+              "Barrel",
+              "FJX Sypher 27\"",
+              55
+            ],
+            [
+              "Magazine",
+              "30 Round Mag",
+              8
+            ],
+            [
+              "Ammunition",
+              "6.8 Wrath High Velocity",
+              63
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/cronen-squall",
+      "militaryUp": [
+        10,
+        17,
+        24,
+        31,
+        39,
+        45,
+        54,
+        60
+      ]
+    },
+    {
+      "id": "mw4-iso-nightshade",
+      "name": "ISO Nightshade",
+      "cl": "SMG",
+      "unlock": 4,
+      "max": 64,
+      "mag": 30,
+      "rpm": 923,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "ISO Trace",
+      "blocks": [
+        "Optic",
+        "Ammunition"
+      ],
+      "military": [
+        11,
+        18,
+        24,
+        30,
+        37,
+        43,
+        49,
+        56
+      ],
+      "special": [
+        [
+          "Asphalt",
+          "25 im Visier"
+        ],
+        [
+          "Black Topo",
+          "5×2 in 10 s"
+        ],
+        [
+          "Brown",
+          "10 auf Distanz"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/iso-nightshade/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "ISO Nightshade Close Range",
+          "code": "S06-3K9Y5-K39PZ-B911",
+          "parts": [
+            [
+              "Barrel",
+              "ZLR Mag-Z 9\"",
+              2
+            ],
+            [
+              "Magazine",
+              "40 Round Mag",
+              10
+            ],
+            [
+              "Rear Grip",
+              "Demo STP-1",
+              6
+            ],
+            [
+              "Stock",
+              "EXP G2-44 Stock",
+              5
+            ],
+            [
+              "Ammunition",
+              "9mm Parabellum High Velocity",
+              61
+            ]
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "role": "ISO Nightshade Sniper Support",
+          "code": "S06-3K9Y5-LJH5N-Z711",
+          "parts": [
+            [
+              "Barrel",
+              "ZLR Carbon-900",
+              41
+            ],
+            [
+              "Underbarrel",
+              "FSS Fireline Grip",
+              23
+            ],
+            [
+              "Magazine",
+              "50 Round Drum Mag",
+              53
+            ],
+            [
+              "Rear Grip",
+              "Bruen MOD3",
+              35
+            ],
+            [
+              "Ammunition",
+              "9mm Parabellum High Velocity",
+              61
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/iso-nightshade",
+      "militaryUp": [
+        12,
+        19,
+        25,
+        31,
+        38,
+        44,
+        50,
+        57
+      ]
+    },
+    {
+      "id": "mw4-vel-46",
+      "name": "VEL 46",
+      "cl": "SMG",
+      "unlock": 13,
+      "max": 60,
+      "mag": 40,
+      "rpm": 952,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "VEL 46 Snap",
+      "blocks": [
+        "Stock"
+      ],
+      "military": [
+        8,
+        14,
+        21,
+        27,
+        32,
+        39,
+        46,
+        53
+      ],
+      "special": [
+        [
+          "Jungle Shadow",
+          "25 im Visier"
+        ],
+        [
+          "Ghast",
+          "10 liegend"
+        ],
+        [
+          "Gunmetal",
+          "10 Kopftreffer"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/vel-46/camos",
+      "builds": [
+        {
+          "date": "2026-12-04",
+          "role": "VEL 46 Sniper Support",
+          "code": "S03-3K9Y5-K3HJT-KW11",
+          "parts": [
+            [
+              "Muzzle",
+              "XRK Herder 40",
+              51
+            ],
+            [
+              "Barrel",
+              "VB-46 Series 11",
+              3
+            ],
+            [
+              "Magazine",
+              "60 Round Drum",
+              33
+            ],
+            [
+              "Rear Grip",
+              "V46 R-Skel Grip",
+              9
+            ],
+            [
+              "Ammunition",
+              "4.6x30mm High Velocity",
+              57
+            ]
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "role": "VEL 46 Close Range",
+          "code": "S03-3K9Y5-L7T46-8711",
+          "parts": [
+            [
+              "Muzzle",
+              "TA TacPro-56",
+              42
+            ],
+            [
+              "Barrel",
+              "RV-B v2 Barrel",
+              45
+            ],
+            [
+              "Underbarrel",
+              "FSS Fireline Grip",
+              10
+            ],
+            [
+              "Stock",
+              "EXP U-Turn Stock",
+              37
+            ],
+            [
+              "Ammunition",
+              "4.6x30mm High Velocity",
+              57
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/vel-46",
+      "militaryUp": [
+        9,
+        15,
+        22,
+        28,
+        33,
+        40,
+        47,
+        54
+      ]
+    },
+    {
+      "id": "mw4-wz55-striga",
+      "name": "WZ.55 Striga",
+      "cl": "SMG",
+      "unlock": 21,
+      "max": 60,
+      "mag": 25,
+      "rpm": 651,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "WZ.55 Striga Rampage",
+      "blocks": [
+        "Optic",
+        "Stock",
+        "Underbarrel"
+      ],
+      "military": [
+        11,
+        17,
+        22,
+        28,
+        35,
+        40,
+        46,
+        53
+      ],
+      "special": [
+        [
+          "Stellation",
+          "25 Schalldämpfer"
+        ],
+        [
+          "Rattlesnake",
+          "10 im Sprung"
+        ],
+        [
+          "Dark Tan",
+          "20 aus nächster Nähe"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/wz55-striga/camos",
+      "builds": [
+        {
+          "date": "2026-12-04",
+          "role": "WZ.55 Striga Close Range",
+          "code": "S04-AUXZ6-DU1Q1-1",
+          "parts": [
+            [
+              "Optic",
+              "ZLR Type C",
+              48
+            ],
+            [
+              "Muzzle",
+              "FTAC Silent Recon",
+              13
+            ],
+            [
+              "Barrel",
+              "GW Sender 500",
+              5
+            ],
+            [
+              "Magazine",
+              "50 Round Drum Mag",
+              49
+            ],
+            [
+              "Stock",
+              "Wire Stock",
+              52
+            ]
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "role": "WZ.55 Striga Sniper Support",
+          "code": "S04-AUXZ6-DTWY1-1",
+          "parts": [
+            [
+              "Optic",
+              "ZLR Type C",
+              48
+            ],
+            [
+              "Muzzle",
+              "FTAC Silent Recon",
+              13
+            ],
+            [
+              "Barrel",
+              "GW Sender 500",
+              5
+            ],
+            [
+              "Magazine",
+              "50 Round Drum Mag",
+              49
+            ],
+            [
+              "Stock",
+              "EXP Calvary II Stock",
+              20
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/wz55-striga",
+      "militaryUp": [
+        12,
+        18,
+        23,
+        29,
+        36,
+        41,
+        47,
+        54
+      ]
+    },
+    {
+      "id": "mw4-ppsh-41",
+      "name": "PPSh-41",
+      "cl": "SMG",
+      "unlock": 27,
+      "max": 62,
+      "mag": 71,
+      "rpm": 1110,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Stock",
+        "Laser",
+        "Fire Mods"
+      ],
+      "apex": "PPSh-41 Ember",
+      "blocks": [
+        "Barrel",
+        "Underbarrel",
+        "Magazine"
+      ],
+      "military": [
+        10,
+        16,
+        22,
+        30,
+        37,
+        43,
+        50,
+        56
+      ],
+      "special": [
+        [
+          "Blackwell",
+          "5×2 in 10 s"
+        ],
+        [
+          "Iron",
+          "10 auf Distanz"
+        ],
+        [
+          "Currents",
+          "45 im Visier"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/ppsh-41/camos",
+      "builds": [
+        {
+          "date": "2026-12-03",
+          "role": "PPSh-41 Close Range",
+          "code": "S05-3LZ4W-1YY11",
+          "parts": [
+            [
+              "Muzzle",
+              "FTAC Silent Recon",
+              12
+            ],
+            [
+              "Barrel",
+              "Hanbit RDR-Tiger 50",
+              33
+            ],
+            [
+              "Magazine",
+              "53 Round Mag",
+              3
+            ],
+            [
+              "Stock",
+              "MT-L5 Jinhwa",
+              41
+            ],
+            [
+              "Laser",
+              "Schlager Visiv-5",
+              4
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/ppsh-41",
+      "militaryUp": [
+        11,
+        17,
+        23,
+        31,
+        38,
+        44,
+        51,
+        57
+      ]
+    },
+    {
+      "id": "mw4-x-58-nyx",
+      "name": "X-58 Nyx",
+      "cl": "SMG",
+      "unlock": 34,
+      "max": 53,
+      "mag": 40,
+      "rpm": 800,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "X-58 Void",
+      "blocks": [
+        "Barrel",
+        "Ammunition"
+      ],
+      "military": [
+        8,
+        14,
+        19,
+        24,
+        28,
+        34,
+        41,
+        46
+      ],
+      "special": [
+        [
+          "Sniper Veil",
+          "10 in Bewegung"
+        ],
+        [
+          "Carbonated",
+          "10 auf Distanz"
+        ],
+        [
+          "Lime",
+          "20 Kopftreffer"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/x-58-nyx/camos",
+      "builds": [
+        {
+          "date": "2026-11-08",
+          "role": "X-58 Nyx Sniper Support",
+          "code": "S08-2N5BH-QQ11",
+          "parts": [
+            [
+              "Barrel",
+              "LX3-V 409mm",
+              44
+            ],
+            [
+              "Underbarrel",
+              "FSS Fireline Grip",
+              19
+            ],
+            [
+              "Magazine",
+              "60 Round Mag",
+              9
+            ],
+            [
+              "Rear Grip",
+              "Mugi 050-T Grip",
+              6
+            ],
+            [
+              "Stock",
+              "Mugi HUL-73.M Stock",
+              3
+            ]
+          ]
+        },
+        {
+          "date": "2026-11-10",
+          "role": "X-58 Nyx Close Range",
+          "code": "S08-5CPV8-3911",
+          "parts": [
+            [
+              "Barrel",
+              "Doksa 4F 305mm",
+              37
+            ],
+            [
+              "Underbarrel",
+              "Mire-50 Tac Grip",
+              7
+            ],
+            [
+              "Magazine",
+              "60 Round Mag",
+              9
+            ],
+            [
+              "Rear Grip",
+              "BOK-980",
+              20
+            ],
+            [
+              "Stock",
+              "Mugi HUL-73.M Stock",
+              3
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/x-58-nyx",
+      "militaryUp": [
+        9,
+        15,
+        20,
+        25,
+        29,
+        35,
+        42,
+        47
+      ]
+    },
+    {
+      "id": "mw4-rezi-12",
+      "name": "Rezi 12",
+      "cl": "SG",
+      "unlock": 4,
+      "max": 60,
+      "mag": 6,
+      "rpm": 150,
+      "slots": [
+        "Optic",
+        "Bolt",
+        "Muzzle",
+        "Guard",
+        "Barrel",
+        "Underbarrel",
+        "Rear Grip",
+        "Comb",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Rezi 12 Enforcer",
+      "blocks": null,
+      "military": [
+        10,
+        17,
+        25,
+        29,
+        37,
+        41,
+        46,
+        53
+      ],
+      "special": [
+        [
+          "Struck Oil",
+          "10 aus nächster Nähe"
+        ],
+        [
+          "Brushstroke",
+          "5 auf Distanz"
+        ],
+        [
+          "White Pine",
+          "20 im Sprung"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/rezi-12/camos",
+      "builds": [
+        {
+          "date": "2026-11-17",
+          "role": "Rezi 12 Close Range",
+          "code": "C03-FTTCP-X11",
+          "parts": [
+            [
+              "Muzzle",
+              "EXP Firelite 12",
+              24
+            ],
+            [
+              "Barrel",
+              "ZLR 12GA Ported 21\"",
+              15
+            ],
+            [
+              "Rear Grip",
+              "XRK Bygone-39",
+              51
+            ],
+            [
+              "Stock",
+              "No Stock",
+              18
+            ],
+            [
+              "Guard",
+              "Demo Service-12G",
+              60
+            ],
+            [
+              "Apex",
+              "Rezi 12 Enforcer",
+              60
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/rezi-12",
+      "militaryUp": [
+        11,
+        18,
+        26,
+        30,
+        38,
+        42,
+        47,
+        54
+      ]
+    },
+    {
+      "id": "mw4-warlord",
+      "name": "Warlord",
+      "cl": "SG",
+      "unlock": 32,
+      "max": 60,
+      "mag": 14,
+      "rpm": 105,
+      "slots": [
+        "Optic",
+        "Bolt",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Warlord Lumen",
+      "blocks": [
+        "Optic",
+        "Laser"
+      ],
+      "military": [
+        12,
+        18,
+        24,
+        29,
+        36,
+        42,
+        48,
+        54
+      ],
+      "special": [
+        [
+          "Redshift",
+          "10 in Bewegung"
+        ],
+        [
+          "Corrupted Clay",
+          "5×2 in 10 s"
+        ],
+        [
+          "Magma Ire",
+          "25 liegend"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/warlord/camos",
+      "builds": [
+        {
+          "date": "2026-11-07",
+          "role": "Warlord Close Range",
+          "code": "C04-21WSP-A93CU-VW71",
+          "parts": [
+            [
+              "Muzzle",
+              "WX-600 Choke",
+              44
+            ],
+            [
+              "Barrel",
+              "NK Gangta-12G",
+              40
+            ],
+            [
+              "Underbarrel",
+              "Mire-50 Tac Grip",
+              55
+            ],
+            [
+              "Laser",
+              "Bruen 22-LPW",
+              23
+            ],
+            [
+              "Ammunition",
+              "12 Gauge Slug",
+              10
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/warlord",
+      "militaryUp": [
+        13,
+        19,
+        25,
+        30,
+        37,
+        43,
+        49,
+        55
+      ]
+    },
+    {
+      "id": "mw4-finn-lmg",
+      "name": "FiNN LMG",
+      "cl": "LMG",
+      "unlock": 4,
+      "max": 59,
+      "mag": 100,
+      "rpm": 587,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "FiNN Adverse",
+      "blocks": null,
+      "military": [
+        11,
+        17,
+        23,
+        29,
+        35,
+        40,
+        46,
+        51
+      ],
+      "special": [
+        [
+          "Desert Tactics",
+          "10 aus nächster Nähe"
+        ],
+        [
+          "Green Tiger",
+          "5×2 ohne Nachladen"
+        ],
+        [
+          "Thunderhead",
+          "15 auf Distanz"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/finn-lmg/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "FiNN LMG Long Range",
+          "code": "L03-3KAR8-MWQ56-JH11",
+          "parts": [
+            [
+              "Optic",
+              "SZ Helios Holo",
+              43
+            ],
+            [
+              "Muzzle",
+              "FSS IS300",
+              35
+            ],
+            [
+              "Barrel",
+              "TA Sustain-99 20\"",
+              33
+            ],
+            [
+              "Rear Grip",
+              "Schlager KM60-G",
+              25
+            ],
+            [
+              "Ammunition",
+              "5.56 NATO High Velocity",
+              42
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/finn-lmg",
+      "militaryUp": [
+        12,
+        18,
+        24,
+        31,
+        37,
+        42,
+        48,
+        53
+      ]
+    },
+    {
+      "id": "mw4-type-73",
+      "name": "Type 73",
+      "cl": "LMG",
+      "unlock": 9,
+      "max": 65,
+      "mag": 60,
+      "rpm": 821,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Type 73 Assault",
+      "blocks": [
+        "Magazine",
+        "Ammunition"
+      ],
+      "military": [
+        11,
+        18,
+        25,
+        33,
+        40,
+        47,
+        54,
+        60
+      ],
+      "special": [
+        [
+          "Ash Pine",
+          "10 aufgestützt"
+        ],
+        [
+          "Outcrop",
+          "5×2 in 10 s"
+        ],
+        [
+          "Foxtrail",
+          "20 Kopftreffer"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/type-73/camos",
+      "builds": [
+        {
+          "date": "2026-11-25",
+          "role": "Type 73 Long Range",
+          "code": "L04-VJU46-5X391-1",
+          "parts": [
+            [
+              "Optic",
+              "SZ Helios Holo",
+              45
+            ],
+            [
+              "Muzzle",
+              "Gauge-12 Mono",
+              43
+            ],
+            [
+              "Barrel",
+              "Haebang ET-9D 772mm",
+              37
+            ],
+            [
+              "Rear Grip",
+              "Assault-L5 Grip",
+              44
+            ],
+            [
+              "Stock",
+              "FTAC RZR0 Stock",
+              22
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/type-73",
+      "militaryUp": [
+        12,
+        19,
+        26,
+        34,
+        41,
+        48,
+        55,
+        61
+      ]
+    },
+    {
+      "id": "mw4-apoc-338",
+      "name": "APOC-338",
+      "cl": "LMG",
+      "unlock": 44,
+      "max": 56,
+      "mag": 50,
+      "rpm": 554,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "APOC-338 Praetor",
+      "blocks": [
+        "Magazine"
+      ],
+      "military": [
+        8,
+        14,
+        21,
+        25,
+        32,
+        39,
+        43,
+        50
+      ],
+      "special": [
+        [
+          "Phantom Flux",
+          "10 Hüftfeuer"
+        ],
+        [
+          "Mineral",
+          "10 auf Distanz"
+        ],
+        [
+          "Tiger Swipe",
+          "45 liegend"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/apoc-338/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "APOC-338 Long Range",
+          "code": "L02-VJU6U-6MEJ1-1",
+          "parts": [
+            [
+              "Optic",
+              "SZ Helios Holo",
+              6
+            ],
+            [
+              "Muzzle",
+              "TV Multical-77",
+              2
+            ],
+            [
+              "Barrel",
+              "SA Trident 24.5\"",
+              4
+            ],
+            [
+              "Rear Grip",
+              "FSS TCB-1 Grip",
+              7
+            ],
+            [
+              "Stock",
+              "EXP Arc-7 Stock",
+              47
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/apoc-338",
+      "militaryUp": [
+        9,
+        15,
+        22,
+        26,
+        33,
+        40,
+        44,
+        51
+      ]
+    },
+    {
+      "id": "mw4-mar-9",
+      "name": "MAR-9",
+      "cl": "DMR",
+      "unlock": 4,
+      "max": 73,
+      "mag": 20,
+      "rpm": 315,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Trigger Action",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "MAR-9 Auto",
+      "blocks": [
+        "Trigger Action"
+      ],
+      "military": [
+        9,
+        18,
+        28,
+        37,
+        44,
+        51,
+        57,
+        68
+      ],
+      "special": [
+        [
+          "Mangrove",
+          "10 aufgestützt"
+        ],
+        [
+          "Fungal Grid",
+          "15 geduckt"
+        ],
+        [
+          "White",
+          "15 auf Distanz"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/mar-9/camos",
+      "builds": [
+        {
+          "date": "2026-11-17",
+          "role": "MAR-9 Long Range",
+          "code": "M02-2R4N6-PWBNF-11",
+          "parts": [
+            [
+              "Optic",
+              "Locus PX3 Canted",
+              51
+            ],
+            [
+              "Muzzle",
+              "EXP Undertow Gen. 2",
+              48
+            ],
+            [
+              "Barrel",
+              "LM Class 6 HBL",
+              8
+            ],
+            [
+              "Magazine",
+              "30 Round Mag",
+              43
+            ],
+            [
+              "Rear Grip",
+              "Hanbit Wrap 76",
+              38
+            ],
+            [
+              "Apex",
+              "MAR-9 Auto",
+              73
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/mar-9",
+      "militaryUp": [
+        10,
+        19,
+        29,
+        38,
+        45,
+        52,
+        58,
+        69
+      ]
+    },
+    {
+      "id": "mw4-oris-86",
+      "name": "Oris 8.6",
+      "cl": "DMR",
+      "unlock": 11,
+      "max": 70,
+      "mag": 10,
+      "rpm": 89,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Bolt",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Oris 8.6 Razor",
+      "blocks": [
+        "Underbarrel"
+      ],
+      "military": [
+        10,
+        17,
+        26,
+        32,
+        41,
+        48,
+        54,
+        60
+      ],
+      "special": [
+        [
+          "Hibiscus",
+          "5 Quickscopes"
+        ],
+        [
+          "Fire Topo",
+          "10×2 in 10 s"
+        ],
+        [
+          "Deep Space",
+          "10×3 ohne Tod"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/oris-86/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "Oris 8.6 Long Range",
+          "code": "M01-Y1K6I-VQN55-1",
+          "parts": [
+            [
+              "Optic",
+              "SZ Helios Holo",
+              46
+            ],
+            [
+              "Barrel",
+              "EXP Shadow-70 14\"",
+              55
+            ],
+            [
+              "Magazine",
+              "20 Round Mag",
+              61
+            ],
+            [
+              "Rear Grip",
+              "Bruen C-Wrap 60",
+              49
+            ],
+            [
+              "Bolt",
+              "Lightfire-5 Quick Bolt",
+              45
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/oris-86",
+      "militaryUp": [
+        11,
+        18,
+        27,
+        33,
+        42,
+        49,
+        55,
+        61
+      ]
+    },
+    {
+      "id": "mw4-mosin-nagant",
+      "name": "Mosin-Nagant",
+      "cl": "DMR",
+      "unlock": 36,
+      "max": 69,
+      "mag": 5,
+      "rpm": 44,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Bolt",
+        "Underbarrel",
+        "Magazine",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Mosin Harpoon",
+      "blocks": [
+        "Barrel",
+        "Muzzle"
+      ],
+      "military": [
+        9,
+        16,
+        24,
+        30,
+        37,
+        46,
+        54,
+        60
+      ],
+      "special": [
+        [
+          "Ice Sheer",
+          "15 Kopftreffer"
+        ],
+        [
+          "Fractal Snow",
+          "5×2 ohne Nachladen"
+        ],
+        [
+          "Sticker Shock",
+          "45 mit Fokus"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/mosin-nagant/camos",
+      "builds": [
+        {
+          "date": "2026-11-09",
+          "role": "Mosin-Nagant Sniper",
+          "code": "M03-3KBEJ-HLEHI-CN11",
+          "parts": [
+            [
+              "Optic",
+              "Schlager 7x",
+              33
+            ],
+            [
+              "Muzzle",
+              "FTAC Silent Recon",
+              34
+            ],
+            [
+              "Barrel",
+              "Mosin K025 Barrel",
+              3
+            ],
+            [
+              "Laser",
+              "XRK Clutch-LS",
+              20
+            ],
+            [
+              "Ammunition",
+              "7.62x54mmR High Velocity",
+              18
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/mosin-nagant",
+      "militaryUp": [
+        10,
+        17,
+        25,
+        31,
+        38,
+        47,
+        55,
+        61
+      ]
+    },
+    {
+      "id": "mw4-kg-7-vulcan",
+      "name": "KG-7 Vulcan",
+      "cl": "SR",
+      "unlock": 4,
+      "max": 75,
+      "mag": 10,
+      "rpm": 41,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Bolt",
+        "Underbarrel",
+        "Magazine",
+        "Comb",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "KG-7 Drillcharge",
+      "blocks": null,
+      "military": [
+        12,
+        21,
+        30,
+        37,
+        46,
+        53,
+        60,
+        68
+      ],
+      "special": [
+        [
+          "Treeline",
+          "5 Hüftfeuer"
+        ],
+        [
+          "Spidersilk",
+          "10 Kopftreffer"
+        ],
+        [
+          "Tension",
+          "10×2 ohne Schaden zu nehmen"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/kg-7-vulcan/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "KG-7 Vulcan Sniper",
+          "code": "R04-3K9Y5-JTFYN-8S51",
+          "parts": [
+            [
+              "Muzzle",
+              "Gauge-12 Mono",
+              32
+            ],
+            [
+              "Barrel",
+              "Haebang RMT762 29\"",
+              43
+            ],
+            [
+              "Stock",
+              "TT G76-RP Stock",
+              47
+            ],
+            [
+              "Ammunition",
+              "7.62x54mmR High Velocity",
+              71
+            ],
+            [
+              "Bolt",
+              "KT76 Light Bolt",
+              63
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/kg-7-vulcan",
+      "militaryUp": [
+        13,
+        22,
+        31,
+        38,
+        47,
+        54,
+        61,
+        69
+      ]
+    },
+    {
+      "id": "mw4-astaroth-57",
+      "name": "Astaroth .57",
+      "cl": "SR",
+      "unlock": 10,
+      "max": 54,
+      "mag": 3,
+      "rpm": 34,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Astaroth .57 Infiltrator",
+      "blocks": [
+        "Optic"
+      ],
+      "military": [
+        9,
+        14,
+        19,
+        25,
+        31,
+        36,
+        41,
+        47
+      ],
+      "special": [
+        [
+          "Dry Brush",
+          "5×3 ohne Tod"
+        ],
+        [
+          "Backcountry",
+          "10 aufgestützt"
+        ],
+        [
+          "Dread Plague",
+          "10×2 in 5 s"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/astaroth-57/camos",
+      "builds": [
+        {
+          "date": "2026-11-11",
+          "role": "Astaroth .57 Sniper",
+          "code": "R03-32TJZ-GLWAN-RF11",
+          "parts": [
+            [
+              "Muzzle",
+              "Usenko 900 BL-X",
+              33
+            ],
+            [
+              "Barrel",
+              "FTAC Harbinger 45\"",
+              22
+            ],
+            [
+              "Stock",
+              "Usenko V8-LKR",
+              3
+            ],
+            [
+              "Laser",
+              "Schlager Visiv-5",
+              6
+            ],
+            [
+              "Ammunition",
+              ".57 Cal High Velocity",
+              50
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/astaroth-57",
+      "militaryUp": [
+        10,
+        15,
+        20,
+        26,
+        32,
+        37,
+        42,
+        48
+      ]
+    },
+    {
+      "id": "mw4-signal-50",
+      "name": "Signal 50",
+      "cl": "SR",
+      "unlock": 35,
+      "max": 74,
+      "mag": 7,
+      "rpm": 111,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Signal Inferno",
+      "blocks": [
+        "Ammunition"
+      ],
+      "military": [
+        9,
+        17,
+        27,
+        34,
+        42,
+        51,
+        56,
+        66
+      ],
+      "special": [
+        [
+          "Anaconda",
+          "5×2 in 5 s"
+        ],
+        [
+          "Ripplewave",
+          "10 Quickscopes"
+        ],
+        [
+          "Sunburn",
+          "20 auf Distanz"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/signal-50/camos",
+      "builds": [
+        {
+          "date": "2026-11-11",
+          "role": "Signal 50 Sniper",
+          "code": "R02-43RSL-YTSQ8-U511",
+          "parts": [
+            [
+              "Optic",
+              "Schlager 7x",
+              28
+            ],
+            [
+              "Muzzle",
+              "FSS HOC-30",
+              60
+            ],
+            [
+              "Barrel",
+              "MR50 Tyrant 29\"",
+              14
+            ],
+            [
+              "Stock",
+              "Cronen SN-Pad50",
+              27
+            ],
+            [
+              "Ammunition",
+              ".50 Cal High Velocity",
+              70
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/signal-50",
+      "militaryUp": [
+        10,
+        18,
+        28,
+        35,
+        43,
+        52,
+        57,
+        67
+      ]
+    },
+    {
+      "id": "mw4-sang-9mm",
+      "name": "Sang 9mm",
+      "cl": "HG",
+      "unlock": 4,
+      "max": 38,
+      "mag": 13,
+      "rpm": 370,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Magazine",
+        "Rear Grip",
+        "Trigger Action",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "SANG Breach",
+      "blocks": [
+        "Laser"
+      ],
+      "military": [
+        8,
+        12,
+        16,
+        20,
+        24,
+        27,
+        30,
+        34
+      ],
+      "special": [
+        [
+          "Autumn",
+          "15 im Visier"
+        ],
+        [
+          "Snakeskin",
+          "3×3 ohne Tod"
+        ],
+        [
+          "Space Time",
+          "25 Akimbo"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/sang-9mm/camos",
+      "builds": [
+        {
+          "date": "2026-11-06",
+          "role": "SANG 9mm Close Range",
+          "code": "P04-3K9Y5-JZM9L-T311",
+          "parts": [
+            [
+              "Muzzle",
+              "SFO Proto-33",
+              36
+            ],
+            [
+              "Barrel",
+              "TT CP-9mm Barrel",
+              6
+            ],
+            [
+              "Magazine",
+              "17 Round Mag",
+              5
+            ],
+            [
+              "Rear Grip",
+              "XRK M-Line Grip",
+              11
+            ],
+            [
+              "Ammunition",
+              "9mm Parabellum High Velocity",
+              32
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/sang-9mm",
+      "militaryUp": [
+        9,
+        13,
+        17,
+        21,
+        25,
+        28,
+        31,
+        35
+      ]
+    },
+    {
+      "id": "mw4-krait-p68",
+      "name": "Krait P68",
+      "cl": "HG",
+      "unlock": 7,
+      "max": 38,
+      "mag": 10,
+      "rpm": null,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Trigger Action",
+        "Magazine",
+        "Rear Grip",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Krait P68 Commando",
+      "blocks": null,
+      "military": [
+        9,
+        13,
+        17,
+        21,
+        24,
+        27,
+        31,
+        34
+      ],
+      "special": [
+        [
+          "Off Grid",
+          "10 rutschend"
+        ],
+        [
+          "Urban Flamingo",
+          "10 aus nächster Nähe"
+        ],
+        [
+          "Smokescreen",
+          "25 Schalldämpfer"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/krait-p68/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "Krait P68 Close Range",
+          "code": "P03-3YHFT-QL11",
+          "parts": [
+            [
+              "Muzzle",
+              "SFO Proto-33",
+              29
+            ],
+            [
+              "Barrel",
+              "XRK Doc-40 6\"",
+              23
+            ],
+            [
+              "Magazine",
+              "20 Round Mag",
+              30
+            ],
+            [
+              "Rear Grip",
+              "Shonay R-Wrap",
+              35
+            ],
+            [
+              "Trigger Action",
+              "P68 Tapper 9",
+              33
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/krait-p68",
+      "militaryUp": [
+        10,
+        14,
+        18,
+        22,
+        25,
+        28,
+        32,
+        35
+      ]
+    },
+    {
+      "id": "mw4-50-gs",
+      "name": ".50 GS",
+      "cl": "HG",
+      "unlock": 41,
+      "max": 37,
+      "mag": 7,
+      "rpm": 166,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Trigger Action",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "GS Magna",
+      "blocks": [
+        "Trigger Action"
+      ],
+      "military": [
+        7,
+        10,
+        13,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "special": [
+        [
+          "Frosted",
+          "10 Kopftreffer"
+        ],
+        [
+          "Splatter Ops",
+          "5×2 in 10 s"
+        ],
+        [
+          "Red Tiger",
+          "15 aus nächster Nähe"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/50-gs/camos",
+      "builds": [
+        {
+          "date": "2026-11-13",
+          "role": ".50 GS Close Range",
+          "code": "P02-VMGBY-353W1-1",
+          "parts": [
+            [
+              "Optic",
+              "KV Corsac Holo",
+              null
+            ],
+            [
+              "Muzzle",
+              "Bruen Retort .50",
+              17
+            ],
+            [
+              "Magazine",
+              "25 Round Drum Mag",
+              37
+            ],
+            [
+              "Laser",
+              "Corvus Aves-3",
+              22
+            ],
+            [
+              "Apex",
+              "GS Magna",
+              null
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/50-gs",
+      "militaryUp": [
+        10,
+        16,
+        22,
+        28,
+        32,
+        36,
+        40,
+        46
+      ]
+    },
+    {
+      "id": "mw4-mojave-357",
+      "name": "Mojave .357",
+      "cl": "HG",
+      "unlock": 48,
+      "max": 44,
+      "mag": 8,
+      "rpm": 141,
+      "slots": [
+        "Optic",
+        "Cylinder",
+        "Muzzle",
+        "Barrel",
+        "Trigger Action",
+        "Rear Grip",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Mojave Lawless",
+      "blocks": [
+        "Trigger Action"
+      ],
+      "military": [
+        8,
+        12,
+        17,
+        21,
+        25,
+        29,
+        34,
+        39
+      ],
+      "special": [
+        [
+          "Miami",
+          "10 ohne Schaden vom Ziel"
+        ],
+        [
+          "Wallpaper",
+          "5×2 ohne Nachladen"
+        ],
+        [
+          "Garland",
+          "15 aus nächster Nähe"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/mojave-357/camos",
+      "builds": [
+        {
+          "date": "2026-12-02",
+          "role": "Mojave .357 Close Range",
+          "code": "P07-43QCL-4VT7C-XN11",
+          "parts": [
+            [
+              "Muzzle",
+              "Matuzek H357-M Comp",
+              2
+            ],
+            [
+              "Barrel",
+              "XRK Greywolf 7.5\"",
+              7
+            ],
+            [
+              "Laser",
+              "GW MDL-2",
+              5
+            ],
+            [
+              "Ammunition",
+              ".357 Magnum Snake Shot",
+              42
+            ],
+            [
+              "Cylinder",
+              "Mojave Speed Cylinder",
+              9
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/mojave-357",
+      "militaryUp": [
+        9,
+        13,
+        18,
+        22,
+        26,
+        30,
+        35,
+        40
+      ]
+    },
+    {
+      "id": "mw4-pila",
+      "name": "PILA",
+      "cl": "RL",
+      "unlock": 4,
+      "max": 46,
+      "mag": 1,
+      "rpm": 8,
+      "slots": [],
+      "apex": null,
+      "blocks": null,
+      "military": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41
+      ],
+      "special": null,
+      "camoSource": "up",
+      "builds": []
+    },
+    {
+      "id": "mw4-rpg-8",
+      "name": "RPG-8",
+      "cl": "RL",
+      "unlock": 23,
+      "max": 46,
+      "mag": 1,
+      "rpm": 20,
+      "slots": [],
+      "apex": null,
+      "blocks": null,
+      "military": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41
+      ],
+      "special": null,
+      "camoSource": "up",
+      "builds": []
+    },
+    {
+      "id": "mw4-jokr",
+      "name": "JOKR",
+      "cl": "RL",
+      "unlock": 43,
+      "max": 46,
+      "mag": 1,
+      "rpm": 13,
+      "slots": [],
+      "apex": null,
+      "blocks": null,
+      "military": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41
+      ],
+      "special": null,
+      "camoSource": "up",
+      "builds": []
+    },
+    {
+      "id": "mw4-pm-40-anvil",
+      "name": "PM-40 Anvil",
+      "cl": "RL",
+      "unlock": 54,
+      "max": 46,
+      "mag": 3,
+      "rpm": 38,
+      "slots": [],
+      "apex": null,
+      "blocks": null,
+      "military": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41
+      ],
+      "special": null,
+      "camoSource": "up",
+      "builds": []
+    },
+    {
+      "id": "mw4-fss-carbon-edge-1095",
+      "name": "FSS Carbon Edge 1095",
+      "cl": "ME",
+      "unlock": 4,
+      "max": 46,
+      "mag": null,
+      "rpm": null,
+      "slots": [],
+      "apex": null,
+      "blocks": null,
+      "military": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41
+      ],
+      "special": null,
+      "camoSource": "up",
+      "builds": []
+    },
+    {
+      "id": "mw4-cronen-osprey",
+      "name": "Cronen Osprey",
+      "cl": "AR",
+      "unlock": "S1 BP 16",
+      "max": 70,
+      "mag": 30,
+      "rpm": 882,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "Cronen Helix Mk. II",
+      "blocks": null,
+      "military": [
+        12,
+        19,
+        25,
+        33,
+        40,
+        48,
+        55,
+        63
+      ],
+      "special": [
+        [
+          "In The Weeds",
+          "10 Hüftfeuer"
+        ],
+        [
+          "Dark Ichor",
+          "30 im Visier"
+        ],
+        [
+          "Chained",
+          "20×2 ohne Nachladen"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/cronen-osprey/camos",
+      "builds": [
+        {
+          "date": "2026-12-04",
+          "role": "Cronen Osprey Long Range",
+          "code": "A02-2TKF8-24ZCN-11",
+          "parts": [
+            [
+              "Optic",
+              "Locus PX3 Canted",
+              32
+            ],
+            [
+              "Muzzle",
+              "FSS IS300",
+              21
+            ],
+            [
+              "Barrel",
+              "IO-556 Tac 18\"",
+              54
+            ],
+            [
+              "Underbarrel",
+              "FSS Fireline Grip",
+              16
+            ],
+            [
+              "Magazine",
+              "60 Round Mag",
+              42
+            ]
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "role": "Cronen Osprey Sniper Support",
+          "code": "A02-A46HI-N11",
+          "parts": [
+            [
+              "Muzzle",
+              "XRK Mil-Tac Suppressor",
+              34
+            ],
+            [
+              "Barrel",
+              "GKL-700 14\"",
+              39
+            ],
+            [
+              "Magazine",
+              "60 Round Mag",
+              42
+            ],
+            [
+              "Rear Grip",
+              "A56 Stout",
+              46
+            ],
+            [
+              "Stock",
+              "Fade Tac 9L",
+              57
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/cronen-osprey"
+    },
+    {
+      "id": "mw4-csg-35",
+      "name": "CSG-35",
+      "cl": "SMG",
+      "unlock": "S1 BP 36",
+      "max": 42,
+      "mag": 28,
+      "rpm": 1200,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "CSG Crossfire",
+      "blocks": null,
+      "military": [
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38
+      ],
+      "special": [
+        [
+          "Polyhedron",
+          "5×3 ohne Tod"
+        ],
+        [
+          "Rind",
+          "30 Schalldämpfer"
+        ],
+        [
+          "Black Grip",
+          "20 in Bewegung"
+        ]
+      ],
+      "camoSource": "https://ggranked.com/games/call-of-duty-warzone/meta/weapons/csg-35/camos",
+      "builds": [
+        {
+          "date": "2026-12-16",
+          "role": "CSG-35 Close Range",
+          "code": "S01-45M6A-PN11",
+          "parts": [
+            [
+              "Muzzle",
+              "EXP Forage-Hvy",
+              35
+            ],
+            [
+              "Underbarrel",
+              "IV-M Hand Stop",
+              15
+            ],
+            [
+              "Magazine",
+              "40 Round Mag",
+              17
+            ],
+            [
+              "Rear Grip",
+              "Matuzek Fire-Pro",
+              39
+            ],
+            [
+              "Stock",
+              "XRK Slight Stock",
+              26
+            ]
+          ]
+        }
+      ],
+      "buildSource": "https://codmunity.gg/weapon/mw4/csg-35"
+    },
+    {
+      "id": "mw4-jak-12",
+      "name": "JAK 12",
+      "cl": "SG",
+      "unlock": "War on Christmas Eventpass",
+      "max": 60,
+      "mag": 8,
+      "rpm": 323,
+      "slots": [
+        "Optic",
+        "Muzzle",
+        "Barrel",
+        "Underbarrel",
+        "Magazine",
+        "Rear Grip",
+        "Stock",
+        "Laser",
+        "Ammunition"
+      ],
+      "apex": "JAK Barrage",
+      "blocks": [
+        "Laser"
+      ],
+      "military": [
+        10,
+        17,
+        24,
+        31,
+        38,
+        44,
+        51,
+        57
+      ],
+      "special": [
+        [
+          "Landfall",
+          "15 im Sprung"
+        ],
+        [
+          "High Woods",
+          "15 im Stand"
+        ],
+        [
+          "Lowtac",
+          "20 rutschend"
+        ]
+      ],
+      "camoSource": "c0",
+      "builds": [],
+      "buildSource": "https://codmunity.gg/weapon/mw4/jak-12"
+    },
+    {
+      "id": "mw4-zlr-talonhawk",
+      "name": "ZLR Talonhawk",
+      "cl": "ME",
+      "unlock": "War on Christmas Eventpass",
+      "max": 46,
+      "mag": null,
+      "rpm": null,
+      "slots": [],
+      "apex": null,
+      "blocks": null,
+      "military": [
+        6,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41
+      ],
+      "special": [
+        [
+          "Chemical Remix",
+          "15 im Sprung"
+        ],
+        [
+          "Peat",
+          "15 schwere Nahkampf-Finisher"
+        ],
+        [
+          "Reef Wash",
+          "15×2 in 5 s"
+        ]
+      ],
+      "camoSource": "t2",
+      "builds": []
+    }
+  ]
+}
