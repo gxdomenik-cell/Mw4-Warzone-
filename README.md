@@ -17,6 +17,18 @@ python3 -m http.server 8000
 Alternativ läuft das Repo ohne Build-Schritt auf GitHub Pages (Quelle: Branch, Ordner `/`).
 three.js liegt lokal unter `vendor/`, es wird kein CDN gebraucht.
 
+### Einzelne HTML-Datei
+
+`mw4-konfigurator.html` enthält CSS, JavaScript und three.js in einer Datei und lässt sich direkt
+per Doppelklick öffnen, auch ohne Webserver. Modelle, Bilder und JSON lädt sie aus diesem öffentlichen
+Repo (`raw.githubusercontent.com`, festgelegt auf einen Commit), sie braucht also Internet.
+Neu erzeugen nach Änderungen an `app/`:
+
+```bash
+npm install esbuild
+python3 tools/build_standalone.py --esbuild node_modules/.bin/esbuild
+```
+
 ## Funktionen
 
 - **Waffenliste** mit Suche, Kategorie-Filter und Meta-Platzierungen (Fernkampf, Nahkampf, Sniper, Sniper-Support).
@@ -38,6 +50,7 @@ index.html          Einstieg
 app/main.js         Daten laden, Oberfläche, Zustand
 app/viewer.js       3D-Ansicht (three.js)
 app/styles.css      Gestaltung
+mw4-konfigurator.html  Einzeldatei-Version (erzeugt von tools/build_standalone.py)
 vendor/three/       three.js 0.187 (MIT-Lizenz)
 data/               Datenpaket (unverändert aus den vier ZIPs MW4-1 … MW4-4)
 ```

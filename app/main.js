@@ -1,6 +1,7 @@
 import { Viewer } from './viewer.js';
 
-const DATA = 'data/';
+// Basis-URL der Daten. Die Einzeldatei-Version setzt window.MW4_DATA_BASE auf das GitHub-Repo.
+const DATA = window.MW4_DATA_BASE || 'data/';
 
 const SLOT_DE = {
   'Optic': 'Optik',
@@ -106,7 +107,9 @@ try {
 } catch (err) {
   document.body.innerHTML = `<div class="fatal"><h1>Daten konnten nicht geladen werden</h1>
     <p>${esc(err.message)}</p>
-    <p>Die Seite muss über einen Webserver geöffnet werden (nicht per Doppelklick als Datei), z.&nbsp;B. <code>python3 -m http.server</code> im Projektordner.</p></div>`;
+    <p>${window.MW4_DATA_BASE
+      ? `Die Daten werden aus dem Internet geladen (<code>${esc(DATA)}</code>). Bitte Internetverbindung prüfen.`
+      : 'Die Seite muss über einen Webserver geöffnet werden (nicht per Doppelklick als Datei), z.&nbsp;B. <code>python3 -m http.server</code> im Projektordner.'}</p></div>`;
   throw err;
 }
 
